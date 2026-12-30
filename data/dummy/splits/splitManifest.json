@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-18T10:20:51",
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "source": "data\\dummy\\pairs_to_label.csv",
+  "totalPairs": 1100,
+  "totalIncidents": 141,
+  "splits": {
+    "train": {
+      "pairs": 770,
+      "incidents": 102,
+      "share": 0.7
+    },
+    "val": {
+      "pairs": 165,
+      "incidents": 19,
+      "share": 0.15
+    },
+    "test": {
+      "pairs": 165,
+      "incidents": 20,
+      "share": 0.15
+    }
+  },
+  "testSha256": "ca6a6be9b3f2b75f39f3529fe19fad33781ac84f36edf605fca1183f275a08e9"
+}

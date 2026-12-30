@@ -1,0 +1,235 @@
+conceptId,group,lang,form
+CT_TYRE,CT,en,tyre
+CT_TYRE,CT,en,tire
+CT_TYRE,CT,si,ටයර්
+CT_TYRE,CT,ta,டயர்
+CT_TYRE,CT,rom,tayar
+CT_DRAIN,CT,en,drain
+CT_DRAIN,CT,si,කාණු
+CT_DRAIN,CT,ta,வடிகால்
+CT_DRAIN,CT,rom,kanuwa
+CT_TANK,CT,en,tank
+CT_TANK,CT,si,ටැංකි
+CT_TANK,CT,ta,நீர்த்தொட்டி
+CT_TANK,CT,ta,தண்ணீர்த்தொட்டி
+CT_TANK,CT,rom,tanki
+CT_COCONUT_SHELL,CT,en,coconut
+CT_COCONUT_SHELL,CT,en,husk
+CT_COCONUT_SHELL,CT,en,shell
+CT_COCONUT_SHELL,CT,si,පොල්
+CT_COCONUT_SHELL,CT,si,ලෙලි
+CT_COCONUT_SHELL,CT,si,කටු
+CT_COCONUT_SHELL,CT,ta,தேங்காய்
+CT_COCONUT_SHELL,CT,ta,மட்டை
+CT_COCONUT_SHELL,CT,ta,ஓடுகள்
+CT_COCONUT_SHELL,CT,rom,pol
+CT_COCONUT_SHELL,CT,rom,polkatu
+CT_FLOWER_POT,CT,en,flower pot
+CT_FLOWER_POT,CT,en,plant pot
+CT_FLOWER_POT,CT,en,pot
+CT_FLOWER_POT,CT,si,මල් පෝච්චි
+CT_FLOWER_POT,CT,si,පෝච්චි
+CT_FLOWER_POT,CT,ta,பூந்தொட்டி
+CT_FLOWER_POT,CT,ta,பூச்சாடி
+CT_POT_TRAY,CT,en,tray
+CT_POT_TRAY,CT,en,saucer
+CT_POT_TRAY,CT,si,පීරිසි
+CT_POT_TRAY,CT,ta,தட்டு
+CT_PIT,CT,en,pit
+CT_PIT,CT,en,hole
+CT_PIT,CT,en,foundation
+CT_PIT,CT,si,වළ
+CT_PIT,CT,si,වළවල්
+CT_PIT,CT,si,අත්තිවාරම්
+CT_PIT,CT,ta,குழி
+CT_PIT,CT,ta,அடித்தள
+CT_WELL,CT,en,well
+CT_WELL,CT,si,ළිඳ
+CT_WELL,CT,ta,கிணறு
+CT_WELL,CT,ta,கிணற்
+CT_WELL,CT,rom,linda
+CT_DISCARDED_CONTAINER,CT,en,container
+CT_DISCARDED_CONTAINER,CT,en,cup
+CT_DISCARDED_CONTAINER,CT,en,bottle
+CT_DISCARDED_CONTAINER,CT,en,cans
+CT_DISCARDED_CONTAINER,CT,en,tin can
+CT_DISCARDED_CONTAINER,CT,en,plastic
+CT_DISCARDED_CONTAINER,CT,si,බඳුන්
+CT_DISCARDED_CONTAINER,CT,si,කෝප්ප
+CT_DISCARDED_CONTAINER,CT,si,බෝතල්
+CT_DISCARDED_CONTAINER,CT,si,ටින්
+CT_DISCARDED_CONTAINER,CT,si,ප්ලාස්ටික්
+CT_DISCARDED_CONTAINER,CT,ta,பாத்திர
+CT_DISCARDED_CONTAINER,CT,ta,கோப்பை
+CT_DISCARDED_CONTAINER,CT,ta,போத்தல்
+CT_DISCARDED_CONTAINER,CT,ta,டின்
+CT_DISCARDED_CONTAINER,CT,ta,பிளாஸ்டிக்
+CT_GUTTER,CT,en,gutter
+CT_GUTTER,CT,si,පීලි
+CT_GUTTER,CT,ta,வடிகுழாய்
+CT_GUTTER,CT,ta,கூரை குழாய்
+CT_CANAL,CT,en,canal
+CT_CANAL,CT,si,ඇළ
+CT_CANAL,CT,ta,கால்வாய்
+CT_GARBAGE,CT,en,garbage
+CT_GARBAGE,CT,en,waste
+CT_GARBAGE,CT,en,rubbish
+CT_GARBAGE,CT,si,කුණු
+CT_GARBAGE,CT,si,කසළ
+CT_GARBAGE,CT,ta,குப்பை
+CT_GARBAGE,CT,ta,கழிவு
+CT_GARBAGE,CT,rom,kunu
+LM_TEMPLE,LM,en,temple
+LM_TEMPLE,LM,si,පන්සල
+LM_TEMPLE,LM,ta,கோவில்
+LM_TEMPLE,LM,ta,கோயில்
+LM_TEMPLE,LM,rom,pansala
+LM_SCHOOL,LM,en,school
+LM_SCHOOL,LM,si,පාසල
+LM_SCHOOL,LM,si,ඉස්කෝල
+LM_SCHOOL,LM,ta,பாடசாலை
+LM_SCHOOL,LM,ta,பள்ளிக்கூட
+LM_SCHOOL,LM,rom,paasala
+LM_SCHOOL,LM,rom,iskole
+LM_BUS_STAND,LM,en,bus
+LM_BUS_STAND,LM,si,බස්
+LM_BUS_STAND,LM,ta,பேருந்து
+LM_BUS_STAND,LM,ta,பஸ்
+LM_MARKET,LM,en,market
+LM_MARKET,LM,si,පොළ
+LM_MARKET,LM,ta,சந்தை
+LM_MARKET,LM,rom,pola
+LM_PLAYGROUND,LM,en,playground
+LM_PLAYGROUND,LM,en,play ground
+LM_PLAYGROUND,LM,si,ක්‍රීඩාංගණ
+LM_PLAYGROUND,LM,si,පිට්ටනි
+LM_PLAYGROUND,LM,ta,மைதான
+LM_HOSPITAL,LM,en,hospital
+LM_HOSPITAL,LM,si,රෝහල
+LM_HOSPITAL,LM,si,ඉස්පිරිතාල
+LM_HOSPITAL,LM,ta,வைத்தியசாலை
+LM_HOSPITAL,LM,ta,மருத்துவமனை
+LM_JUNCTION,LM,en,junction
+LM_JUNCTION,LM,si,හන්දි
+LM_JUNCTION,LM,ta,சந்தி
+LM_JUNCTION,LM,rom,handiya
+LM_RAILWAY_STATION,LM,en,railway
+LM_RAILWAY_STATION,LM,en,train station
+LM_RAILWAY_STATION,LM,si,දුම්රිය
+LM_RAILWAY_STATION,LM,ta,புகையிரத
+LM_CHURCH,LM,en,church
+LM_CHURCH,LM,si,කතෝලික පල්ලිය
+LM_CHURCH,LM,ta,தேவாலய
+LM_MOSQUE,LM,en,mosque
+LM_MOSQUE,LM,si,මුස්ලිම් පල්ලිය
+LM_MOSQUE,LM,ta,பள்ளிவாசல்
+LM_SHOP,LM,en,shop
+LM_SHOP,LM,si,කඩේ
+LM_SHOP,LM,si,කඩය
+LM_SHOP,LM,ta,கடை
+LM_EMPTY_LAND,LM,en,empty land
+LM_EMPTY_LAND,LM,en,vacant land
+LM_EMPTY_LAND,LM,si,හිස් ඉඩම
+LM_EMPTY_LAND,LM,ta,வெற்று நிலத்
+LM_EMPTY_LAND,LM,ta,வெற்று நிலம்
+LM_CONSTRUCTION_SITE,LM,en,construction
+LM_CONSTRUCTION_SITE,LM,en,building site
+LM_CONSTRUCTION_SITE,LM,si,ඉදිකිරීම්
+LM_CONSTRUCTION_SITE,LM,si,ගොඩනැගිලි
+LM_CONSTRUCTION_SITE,LM,ta,கட்டுமான
+LM_CONSTRUCTION_SITE,LM,ta,கட்டிட
+POS_NEAR,POS,en,near
+POS_NEAR,POS,en,close to
+POS_NEAR,POS,en,next to
+POS_NEAR,POS,en,beside
+POS_NEAR,POS,si,ළඟ
+POS_NEAR,POS,si,අසල
+POS_NEAR,POS,ta,அருகில்
+POS_NEAR,POS,rom,langa
+POS_BEHIND,POS,en,behind
+POS_BEHIND,POS,si,පිටුපස
+POS_BEHIND,POS,si,පිටිපස්සේ
+POS_BEHIND,POS,ta,பின்னால்
+POS_BEHIND,POS,ta,பின்புற
+POS_BEHIND,POS,rom,pitipasse
+POS_ROOF,POS,en,roof
+POS_ROOF,POS,si,වහලේ
+POS_ROOF,POS,si,වහළ
+POS_ROOF,POS,ta,கூரை
+POS_INSIDE,POS,en,inside
+POS_INSIDE,POS,si,ඇතුළේ
+POS_INSIDE,POS,si,ඇතුළත
+POS_INSIDE,POS,ta,உள்ளே
+POS_UNDER,POS,en,under
+POS_UNDER,POS,si,යට
+POS_UNDER,POS,ta,கீழ்
+POS_EDGE,POS,en,bank
+POS_EDGE,POS,en,edge
+POS_EDGE,POS,en,along
+POS_EDGE,POS,si,ඉවුර
+POS_EDGE,POS,si,අයින
+POS_EDGE,POS,ta,கரை
+POS_EDGE,POS,ta,ஓரத்
+POS_ROADSIDE,POS,en,roadside
+POS_ROADSIDE,POS,en,road side
+POS_ROADSIDE,POS,si,පාර අයින
+POS_ROADSIDE,POS,ta,சாலையோர
+POS_ROADSIDE,POS,ta,வீதியோர
+WC_STAGNANT,WC,en,stagnant
+WC_STAGNANT,WC,en,standing
+WC_STAGNANT,WC,en,still water
+WC_STAGNANT,WC,en,collect
+WC_STAGNANT,WC,en,holding water
+WC_STAGNANT,WC,en,not flowing
+WC_STAGNANT,WC,si,රැඳි
+WC_STAGNANT,WC,si,එකතු
+WC_STAGNANT,WC,si,ගලන්නේ නැහැ
+WC_STAGNANT,WC,ta,தேங்கி
+WC_STAGNANT,WC,ta,தேங்கிய
+WC_STAGNANT,WC,ta,ஓடவில்லை
+WC_STAGNANT,WC,rom,radila
+WC_FILLED,WC,en,filled
+WC_FILLED,WC,en,full
+WC_FILLED,WC,en,fill
+WC_FILLED,WC,si,පිරි
+WC_FILLED,WC,ta,நிரம்பி
+WC_FILLED,WC,ta,நிறைந்து
+WC_FILLED,WC,rom,pirila
+WC_OVERFLOW,WC,en,overflow
+WC_OVERFLOW,WC,si,උතුරා
+WC_OVERFLOW,WC,ta,நிரம்பி வழி
+WC_RAIN,WC,en,rain
+WC_RAIN,WC,si,වැසි
+WC_RAIN,WC,ta,மழைநீர்
+WC_RAIN,WC,ta,மழை
+WC_RAIN,WC,rom,wahi
+WC_GREEN,WC,en,green
+WC_GREEN,WC,si,කොළ පාට
+WC_GREEN,WC,ta,பச்சை
+WC_LARVAE,WC,en,larvae
+WC_LARVAE,WC,en,larva
+WC_LARVAE,WC,en,wriggler
+WC_LARVAE,WC,si,කීට
+WC_LARVAE,WC,ta,புழு
+WC_LARVAE,WC,ta,லார்வா
+WC_LARVAE,WC,rom,keetayan
+WC_MOSQUITO,WC,en,mosquito
+WC_MOSQUITO,WC,si,මදුරු
+WC_MOSQUITO,WC,ta,கொசு
+WC_MOSQUITO,WC,ta,நுளம்பு
+WC_MOSQUITO,WC,rom,maduru
+WC_UNCOVERED,WC,en,uncovered
+WC_UNCOVERED,WC,en,open
+WC_UNCOVERED,WC,en,not covered
+WC_UNCOVERED,WC,si,වහලා නැති
+WC_UNCOVERED,WC,si,වහලා නැහැ
+WC_UNCOVERED,WC,si,වසා නැති
+WC_UNCOVERED,WC,ta,மூடப்படாத
+WC_UNCOVERED,WC,ta,மூடப்படவில்லை
+WC_UNCOVERED,WC,ta,திறந்த
+WC_BLOCKED,WC,en,blocked
+WC_BLOCKED,WC,en,clogged
+WC_BLOCKED,WC,si,හිරවෙලා
+WC_BLOCKED,WC,si,හිර වෙලා
+WC_BLOCKED,WC,ta,அடைபட்ட
+WC_BLOCKED,WC,ta,அடைப்பு

@@ -1,0 +1,10 @@
+﻿method,description,gridSize,trials,search,valPrecision,valRecall,valF1,trainF1
+B1,distance + days thresholds,1400,1400,full grid,0.9583,1.0,0.9787,0.981
+B2,TF-IDF text cosine,14,14,full grid,0.4314,0.9565,0.5946,0.5598
+B3,Fellegi-Sunter (EM),14,14,full grid,0.9014,0.9275,0.9143,0.9071
+B4,"linear weighted sum (fixed radius, window)",4620,2000,random from grid,0.9583,1.0,0.9787,0.9567
+P,G-MSTEF (full),207765,2000,random from grid,0.9718,1.0,0.9857,0.981
+A1,P without CCN (TF-IDF text),207765,2000,random from grid,0.9718,1.0,0.9857,0.9537
+A2,P with fixed sigma,30780,2000,random from grid,0.9718,1.0,0.9857,0.9641
+A3,P without status reset,207765,2000,random from grid,0.9718,1.0,0.9857,0.981
+A4,"P without gates and coverage (linear, score-band defer)",23085,2000,random from grid,0.9583,1.0,0.9787,0.9637

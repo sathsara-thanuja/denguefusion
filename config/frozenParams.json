@@ -1,0 +1,439 @@
+{
+  "frozen": "2026-12-21T12:23:29",
+  "engineVersion": "0.7.0",
+  "tunedOn": "val",
+  "testSplitRead": false,
+  "split": {
+    "seed": 42,
+    "ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "splits": {
+      "train": {
+        "pairs": 770,
+        "incidents": 102,
+        "share": 0.7
+      },
+      "val": {
+        "pairs": 165,
+        "incidents": 19,
+        "share": 0.15
+      },
+      "test": {
+        "pairs": 165,
+        "incidents": 20,
+        "share": 0.15
+      }
+    },
+    "testSha256": "ca6a6be9b3f2b75f39f3529fe19fad33781ac84f36edf605fca1183f275a08e9"
+  },
+  "protocol": {
+    "budgetPerMethod": 2000,
+    "samplingSeed": 42,
+    "objective": "stage 1 binary val F1; stage 2 auto F1 with deferral <= beta; stage 3 B-cubed F1",
+    "tieBreak": "closest to reference setting (Table 3.4 initial values), then higher threshold",
+    "thresholdGrid": "0.01-0.99 step 0.01 (B3: 99 points min-max of W)",
+    "wCFixed": 0.15,
+    "fixedByDesign": {
+      "defaultAccuracyM": 30.0,
+      "beta": 0.2
+    }
+  },
+  "methods": {
+    "B1": {
+      "distance_m": 90.0,
+      "days": 10.0
+    },
+    "B2": {
+      "ngramMin": 1,
+      "ngramMax": 2,
+      "threshold": 0.01
+    },
+    "B3": {
+      "ngramMin": 1,
+      "ngramMax": 4,
+      "threshold": 1.6084,
+      "emMatchShare": 0.512
+    },
+    "B4": {
+      "weights": {
+        "T": 0.1,
+        "G": 0.65,
+        "M": 0.25
+      },
+      "radiusM": 100.0,
+      "windowDays": 14.0,
+      "threshold": 0.32,
+      "ngramMin": 1,
+      "ngramMax": 2
+    },
+    "P": {
+      "textMode": "ccn",
+      "adaptiveSpatial": true,
+      "statusAware": true,
+      "gates": [
+        "space",
+        "status",
+        "conflict"
+      ],
+      "renormalise": true,
+      "ngramMin": 3,
+      "ngramMax": 5,
+      "weights": {
+        "T": 0.05,
+        "G": 0.75,
+        "M": 0.05,
+        "C": 0.15
+      },
+      "defaultAccuracyM": 30.0,
+      "sigmaSiteM": {
+        "point": 5.0,
+        "property": 30.0,
+        "large": 30.0
+      },
+      "fixedSigmaM": null,
+      "lambdaDays": 7.0,
+      "kappa": 3.0,
+      "rho": 0.5,
+      "binaryThreshold": 0.25,
+      "eMin": 0.5,
+      "thetaLow": 0.25,
+      "thetaHigh": 0.38,
+      "beta": 0.2,
+      "phi": 0.5
+    },
+    "A1": {
+      "textMode": "tfidf",
+      "adaptiveSpatial": true,
+      "statusAware": true,
+      "gates": [
+        "space",
+        "status",
+        "conflict"
+      ],
+      "renormalise": true,
+      "ngramMin": 3,
+      "ngramMax": 5,
+      "weights": {
+        "T": 0.5,
+        "G": 0.35,
+        "M": 0.0,
+        "C": 0.15
+      },
+      "defaultAccuracyM": 30.0,
+      "sigmaSiteM": {
+        "point": 3.0,
+        "property": 20.0,
+        "large": 50.0
+      },
+      "fixedSigmaM": null,
+      "lambdaDays": 7.0,
+      "kappa": 3.0,
+      "rho": 0.5,
+      "binaryThreshold": 0.18,
+      "eMin": 0.5,
+      "thetaLow": 0.18,
+      "thetaHigh": 0.18,
+      "beta": 0.2
+    },
+    "A2": {
+      "textMode": "ccn",
+      "adaptiveSpatial": false,
+      "statusAware": true,
+      "gates": [
+        "space",
+        "status",
+        "conflict"
+      ],
+      "renormalise": true,
+      "ngramMin": 3,
+      "ngramMax": 5,
+      "weights": {
+        "T": 0.15,
+        "G": 0.7,
+        "M": 0.0,
+        "C": 0.15
+      },
+      "defaultAccuracyM": 30.0,
+      "sigmaSiteM": {
+        "point": 5.0,
+        "property": 20.0,
+        "large": 50.0
+      },
+      "fixedSigmaM": 50.0,
+      "lambdaDays": 7.0,
+      "kappa": 3.0,
+      "rho": 0.5,
+      "binaryThreshold": 0.34,
+      "eMin": 0.5,
+      "thetaLow": 0.34,
+      "thetaHigh": 0.37,
+      "beta": 0.2
+    },
+    "A3": {
+      "textMode": "ccn",
+      "adaptiveSpatial": true,
+      "statusAware": false,
+      "gates": [
+        "space",
+        "status",
+        "conflict"
+      ],
+      "renormalise": true,
+      "ngramMin": 3,
+      "ngramMax": 5,
+      "weights": {
+        "T": 0.05,
+        "G": 0.75,
+        "M": 0.05,
+        "C": 0.15
+      },
+      "defaultAccuracyM": 30.0,
+      "sigmaSiteM": {
+        "point": 5.0,
+        "property": 30.0,
+        "large": 30.0
+      },
+      "fixedSigmaM": null,
+      "lambdaDays": 7.0,
+      "kappa": 3.0,
+      "rho": 0.5,
+      "binaryThreshold": 0.25,
+      "eMin": 0.5,
+      "thetaLow": 0.25,
+      "thetaHigh": 0.38,
+      "beta": 0.2
+    },
+    "A4": {
+      "textMode": "ccn",
+      "adaptiveSpatial": true,
+      "statusAware": true,
+      "gates": [],
+      "renormalise": false,
+      "ngramMin": 3,
+      "ngramMax": 5,
+      "weights": {
+        "T": 0.1,
+        "G": 0.75,
+        "M": 0.0,
+        "C": 0.15
+      },
+      "defaultAccuracyM": 30.0,
+      "sigmaSiteM": {
+        "point": 10.0,
+        "property": 20.0,
+        "large": 30.0
+      },
+      "fixedSigmaM": null,
+      "lambdaDays": 7.0,
+      "kappa": 3.0,
+      "rho": 0.5,
+      "binaryThreshold": 0.22,
+      "eMin": 0.0,
+      "thetaLow": 0.22,
+      "thetaHigh": 0.39,
+      "beta": 0.2
+    },
+    "A5": {
+      "sameAs": "P",
+      "clusters": false,
+      "blocking": false,
+      "note": "pairwise decisions with P's frozen values; no parameter of its own"
+    }
+  },
+  "valResults": [
+    {
+      "method": "B1",
+      "description": "distance + days thresholds",
+      "gridSize": 1400,
+      "trials": 1400,
+      "search": "full grid",
+      "valPrecision": 0.9583,
+      "valRecall": 1.0,
+      "valF1": 0.9787,
+      "trainF1": 0.981
+    },
+    {
+      "method": "B2",
+      "description": "TF-IDF text cosine",
+      "gridSize": 14,
+      "trials": 14,
+      "search": "full grid",
+      "valPrecision": 0.4314,
+      "valRecall": 0.9565,
+      "valF1": 0.5946,
+      "trainF1": 0.5598
+    },
+    {
+      "method": "B3",
+      "description": "Fellegi-Sunter (EM)",
+      "gridSize": 14,
+      "trials": 14,
+      "search": "full grid",
+      "valPrecision": 0.9014,
+      "valRecall": 0.9275,
+      "valF1": 0.9143,
+      "trainF1": 0.9071
+    },
+    {
+      "method": "B4",
+      "description": "linear weighted sum (fixed radius, window)",
+      "gridSize": 4620,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9583,
+      "valRecall": 1.0,
+      "valF1": 0.9787,
+      "trainF1": 0.9567
+    },
+    {
+      "method": "P",
+      "description": "G-MSTEF (full)",
+      "gridSize": 207765,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9718,
+      "valRecall": 1.0,
+      "valF1": 0.9857,
+      "trainF1": 0.981
+    },
+    {
+      "method": "A1",
+      "description": "P without CCN (TF-IDF text)",
+      "gridSize": 207765,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9718,
+      "valRecall": 1.0,
+      "valF1": 0.9857,
+      "trainF1": 0.9537
+    },
+    {
+      "method": "A2",
+      "description": "P with fixed sigma",
+      "gridSize": 30780,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9718,
+      "valRecall": 1.0,
+      "valF1": 0.9857,
+      "trainF1": 0.9641
+    },
+    {
+      "method": "A3",
+      "description": "P without status reset",
+      "gridSize": 207765,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9718,
+      "valRecall": 1.0,
+      "valF1": 0.9857,
+      "trainF1": 0.981
+    },
+    {
+      "method": "A4",
+      "description": "P without gates and coverage (linear, score-band defer)",
+      "gridSize": 23085,
+      "trials": 2000,
+      "search": "random from grid",
+      "valPrecision": 0.9583,
+      "valRecall": 1.0,
+      "valF1": 0.9787,
+      "trainF1": 0.9637
+    }
+  ],
+  "threeWay": [
+    {
+      "method": "P",
+      "eMin": 0.5,
+      "thetaLow": 0.25,
+      "thetaHigh": 0.38,
+      "deferralRate": 0.0303,
+      "nDeferred": 5,
+      "autoPrecision": 1.0,
+      "autoRecall": 1.0,
+      "autoF1": 1.0,
+      "deferredDuplicates": 3
+    },
+    {
+      "method": "A1",
+      "eMin": 0.5,
+      "thetaLow": 0.18,
+      "thetaHigh": 0.18,
+      "deferralRate": 0.0,
+      "nDeferred": 0,
+      "autoPrecision": 0.9718,
+      "autoRecall": 1.0,
+      "autoF1": 0.9857,
+      "deferredDuplicates": 0
+    },
+    {
+      "method": "A2",
+      "eMin": 0.5,
+      "thetaLow": 0.34,
+      "thetaHigh": 0.37,
+      "deferralRate": 0.0364,
+      "nDeferred": 6,
+      "autoPrecision": 1.0,
+      "autoRecall": 1.0,
+      "autoF1": 1.0,
+      "deferredDuplicates": 4
+    },
+    {
+      "method": "A3",
+      "eMin": 0.5,
+      "thetaLow": 0.25,
+      "thetaHigh": 0.38,
+      "deferralRate": 0.0303,
+      "nDeferred": 5,
+      "autoPrecision": 1.0,
+      "autoRecall": 1.0,
+      "autoF1": 1.0,
+      "deferredDuplicates": 3
+    },
+    {
+      "method": "A4",
+      "eMin": 0.0,
+      "thetaLow": 0.22,
+      "thetaHigh": 0.39,
+      "deferralRate": 0.0727,
+      "nDeferred": 12,
+      "autoPrecision": 1.0,
+      "autoRecall": 1.0,
+      "autoF1": 1.0,
+      "deferredDuplicates": 9
+    }
+  ],
+  "phiGrid": [
+    {
+      "phi": 0.3,
+      "bcubedP": 0.9891,
+      "bcubedR": 0.9603,
+      "bcubedF1": 0.9745,
+      "clusters": 68,
+      "trueIncidents": 65,
+      "meanComparisons": 2.082
+    },
+    {
+      "phi": 0.5,
+      "bcubedP": 0.9891,
+      "bcubedR": 0.9603,
+      "bcubedF1": 0.9745,
+      "clusters": 68,
+      "trueIncidents": 65,
+      "meanComparisons": 2.082
+    },
+    {
+      "phi": 0.7,
+      "bcubedP": 0.9891,
+      "bcubedR": 0.9603,
+      "bcubedF1": 0.9745,
+      "clusters": 68,
+      "trueIncidents": 65,
+      "meanComparisons": 2.082
+    }
+  ],
+  "commitId": null
+}

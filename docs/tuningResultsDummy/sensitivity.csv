@@ -1,0 +1,11 @@
+﻿check,value,valF1AtFrozenThreshold,valF1BestThreshold,thetaLow,thetaHigh,deferralRate,autoPrecision,autoF1,settingsAtBest
+a0 (m),10.0,0.896,0.9784,,,,,,
+a0 (m),20.0,0.9624,0.9784,,,,,,
+a0 (m),30.0,0.9857,0.9857,,,,,,
+a0 (m),40.0,0.965,0.9857,,,,,,
+a0 (m),50.0,0.9517,0.9857,,,,,,
+beta,0.05,,,0.25,0.38,0.0303,1.0,1.0,
+beta,0.1,,,0.25,0.38,0.0303,1.0,1.0,
+beta,0.2,,,0.25,0.38,0.0303,1.0,1.0,
+beta,0.3,,,0.25,0.38,0.0303,1.0,1.0,
+P full grid (unequal budget),207765.0,,0.9857,,,,,,1332.0

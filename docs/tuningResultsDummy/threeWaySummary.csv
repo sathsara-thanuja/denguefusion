@@ -1,0 +1,6 @@
+﻿method,eMin,thetaLow,thetaHigh,deferralRate,nDeferred,autoPrecision,autoRecall,autoF1,deferredDuplicates
+P,0.5,0.25,0.38,0.0303,5,1.0,1.0,1.0,3
+A1,0.5,0.18,0.18,0.0,0,0.9718,1.0,0.9857,0
+A2,0.5,0.34,0.37,0.0364,6,1.0,1.0,1.0,4
+A3,0.5,0.25,0.38,0.0303,5,1.0,1.0,1.0,3
+A4,0.0,0.22,0.39,0.0727,12,1.0,1.0,1.0,9
